@@ -1,0 +1,22 @@
+# Dataset and images
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated artifacts
+artifacts/
+*.db
