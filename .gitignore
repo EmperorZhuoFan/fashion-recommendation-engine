@@ -1,5 +1,8 @@
 # Dataset and images
-data/
+/data/raw/
+/data/images/
+/data/interim/
+/data/processed/
 
 # Python
 __pycache__/
