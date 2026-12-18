@@ -1,25 +1,48 @@
-# Dataset and images
+# ── Datasets and images (never commit) ──
 /data/raw/
-/data/images/
+/data/Images/
 /data/interim/
 /data/processed/
 
-# Python
+# ── Generated artifacts ──
+# Revisit at the MLOps phase (DVC / small reports)
+/artifacts/
+mlruns/
+*.db
+*.sqlite3
+
+# ── Python ──
 __pycache__/
 *.py[cod]
+*.egg-info/
+build/
+dist/
 .venv/
 venv/
 
-# Environment
+# ── Tool caches ──
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── Environment and secrets ──
 .env
 .env.*
+!.env.example
 
-# IDE
+# ── IDE ──
 .vscode/
+.idea/
 
-# Jupyter
+# ── Jupyter ──
 .ipynb_checkpoints/
 
-# Generated artifacts
-artifacts/
-*.db
+# ── Frontend ──
+node_modules/
+frontend/dist/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
